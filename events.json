@@ -1,4 +1,11 @@
 {
-  "updated": "Błąd Vision: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "events": []
+  "updated": "1.12.2026, 04:53:20",
+  "events": [
+    {
+      "id": "MECZ_KARNETY_WIOSNA_2027",
+      "title": "WISŁA KRAKÓW - Karnety Wiosna 2027",
+      "date": "2027-03-01T00:00:00",
+      "tickets": 2265
+    }
+  ]
 }
